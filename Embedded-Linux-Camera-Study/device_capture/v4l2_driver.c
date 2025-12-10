@@ -30,7 +30,7 @@ int camera_init(const char *dev_name, int *width, int *height) {
     fmt.type = V4L2_BUF_TYPE_VIDEO_CAPTURE;
     fmt.fmt.pix.width = *width;
     fmt.fmt.pix.height = *height;
-    // 重点：嵌入式常用 YUYV 格式，节省带宽
+    // 嵌入式常用 YUYV 格式，节省带宽
     fmt.fmt.pix.pixelformat = V4L2_PIX_FMT_YUYV; 
     fmt.fmt.pix.field = V4L2_FIELD_INTERLACED;
 
